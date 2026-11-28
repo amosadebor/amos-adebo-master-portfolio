@@ -4,13 +4,14 @@ A responsive, static portfolio website for presenting work across operations ana
 
 ## Project structure
 
-- `index.html` — master portfolio homepage
-- `projects/manufacturing-analytics.html` — published manufacturing analytics case study
-- `projects/sanitation-management.html` — sanitation-system prototype case study
-- `assets/styles.css` — site-wide styling
-- `assets/case-study.css` — case-study page styling
-- `assets/site.js` — mobile navigation and current-year footer
-- `assets/favicon.svg` — simple portfolio favicon
+- index.html — master portfolio homepage
+- manufacturing-analytics.html — manufacturing analytics case study
+- sanitation-management.html — sanitation management case study
+- styles.css — main website styling
+- case-study.css — case study page styling
+- site.js — navigation and footer functionality
+- favicon.svg — portfolio favicon
+- README.md — project documentation
 
 ## Current content status
 
